@@ -1,0 +1,9 @@
+{
+  "name": "miura/customer-management-system",
+  "description": "Customer management system for Heroku PHP deployment",
+  "type": "project",
+  "require": {
+    "php": "^8.2",
+    "ext-mysqli": "*"
+  }
+}
